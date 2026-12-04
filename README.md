@@ -5,9 +5,9 @@ Two bioinformatics tools written in Java, each with a Python CGI web interface:
 - **Alignment:** pairwise protein sequence alignment with Gotoh (affine gap costs) or Needleman-Wunsch / Smith-Waterman (linear gap costs), in global, local and freeshift mode.
 - **GOR:** secondary structure prediction (helix, sheet, coil) with GOR I, III and IV. It can also predict from multiple alignments (GOR V), train new models and validate predictions with Q3 and SOV scores.
 
-This was a group project by group 15 of the bioinformatics programming lab (ProPra) at LMU/TUM Munich.
+This was a group project for the bioinformatics programming lab (ProPra) at LMU/TUM Munich.
 
-**Contents:** [Contributors](#contributors) · [Folders](#folders) · [Setup](#setup) · [Alignment](#alignment) · [GOR](#gor) · [Results](#results) · [Web interface](#web-interface) · [Known limitations](#known-limitations)
+**Contents:** [Contributors](#contributors) · [Folders](#folders) · [Setup](#setup) · [Alignment](#alignment) · [GOR](#gor) · [Results](#results) · [Web interface](#web-interface)
 
 ## Contributors
 
