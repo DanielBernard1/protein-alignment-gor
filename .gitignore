@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+
+# Editors and system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+~$*
+
+# Python and Java builds
+__pycache__/
+*.pyc
+.venv/
+*.class
+out/
+jars/
+
+# Files the web pages create while running
+alignment/web/dp/*
+gor/web/uploads/*
+gor/web/All_pdb_files/*
+!.gitkeep
+alignment/web/pairs.txt
+alignment/web/seqlib.txt
+alignment/web/alignment.fasta
+gor/web/sec_lib.txt
+gor/web/testprot.html
+gor/web/tmp_idlist.txt
+gor/web/jsmol/
+res_benchmark.csv
